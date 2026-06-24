@@ -1,0 +1,63 @@
+<div class="full-width-card" style="margin-top: 20px;">
+    <h3 style="color: var(--neon-blue); text-transform: uppercase; letter-spacing: 2px;">// Number System Translators</h3>
+</div>
+
+<div class="card glass-panel">
+    <div class="card-title">Denary ⇄ Binary Matrix</div>
+    <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 10px;">Convert base-10 integers to base-2 elements or vice versa.</p>
+    <input type="text" id="num-db-input" class="terminal-field crypto-io" placeholder="Enter target sequence...">
+    
+    <div class="crypto-controls">
+        <select id="num-db-mode" style="background:#0a0f1d; color:var(--neon-green); border:1px solid var(--border-glass); padding:5px; font-family:var(--font-mono);">
+            <option value="d2b">Denary → Binary</option>
+            <option value="b2d">Binary → Denary</option>
+        </select>
+    </div>
+    
+    <div class="crypto-btn-group">
+        <button class="btn-cyber" onclick="CryptoModule.translateDb()">Convert</button>
+        <button class="btn-cyber btn-util" onclick="CryptoModule.copy('num-db-output')">Copy</button>
+        <button class="btn-cyber btn-util" onclick="CryptoModule.clear('num-db-input', 'num-db-output')">Clear</button>
+    </div>
+    <div id="num-db-output" class="crypto-output-box"></div>
+</div>
+
+<div class="card glass-panel">
+    <div class="card-title">Denary ⇄ Hexadecimal Matrix</div>
+    <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 10px;">Convert base-10 integers to base-16 positional characters.</p>
+    <input type="text" id="num-dh-input" class="terminal-field crypto-io" placeholder="Enter target sequence...">
+    
+    <div class="crypto-controls">
+        <select id="num-dh-mode" style="background:#0a0f1d; color:var(--neon-green); border:1px solid var(--border-glass); padding:5px; font-family:var(--font-mono);">
+            <option value="d2h">Denary → Hexadecimal</option>
+            <option value="h2d">Hexadecimal → Denary</option>
+        </select>
+    </div>
+    
+    <div class="crypto-btn-group">
+        <button class="btn-cyber" onclick="CryptoModule.translateDh()">Convert</button>
+        <button class="btn-cyber btn-util" onclick="CryptoModule.copy('num-dh-output')">Copy</button>
+        <button class="btn-cyber btn-util" onclick="CryptoModule.clear('num-dh-input', 'num-dh-output') text-muted">Clear</button>
+    </div>
+    <div id="num-dh-output" class="crypto-output-box"></div>
+</div>
+
+<div class="card glass-panel">
+    <div class="card-title">Binary ⇄ Hexadecimal Matrix</div>
+    <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 10px;">Translate base-2 stream structures directly into base-16 hex bytes.</p>
+    <input type="text" id="num-bh-input" class="terminal-field crypto-io" placeholder="Enter target sequence...">
+    
+    <div class="crypto-controls">
+        <select id="num-bh-mode" style="background:#0a0f1d; color:var(--neon-green); border:1px solid var(--border-glass); padding:5px; font-family:var(--font-mono);">
+            <option value="b2h">Binary → Hexadecimal</option>
+            <option value="h2b">Hexadecimal → Binary</option>
+        </select>
+    </div>
+    
+    <div class="crypto-btn-group">
+        <button class="btn-cyber" onclick="CryptoModule.translateBh()">Convert</button>
+        <button class="btn-cyber btn-util" onclick="CryptoModule.copy('num-bh-output')">Copy</button>
+        <button class="btn-cyber btn-util" onclick="CryptoModule.clear('num-bh-input', 'num-bh-output')">Clear</button>
+    </div>
+    <div id="num-bh-output" class="crypto-output-box"></div>
+</div>
